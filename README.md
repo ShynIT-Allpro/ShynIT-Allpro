@@ -2,15 +2,13 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
 </p>
 
-<h1 align="center">Hi, I'm Hồng Phong</h1>
+<h1 align="center">Hi, I'm Hồng Phong 🐱</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=6E40C9&center=true&vCenter=true&width=650&lines=C%23+%2F+.NET+Developer;Desktop+Software+%26+Automation;Creator+of+ZALLPRO" alt="Typing introduction">
 </p>
 
-<p align="center">
-  Building practical software, automation tools, and products that help people work smarter.
-</p>
+<p align="center">Building practical software, automation tools, and products that help people work smarter.</p>
 
 <p align="center">
   <a href="https://github.com/ShynIT-Allpro"><img src="https://img.shields.io/badge/GitHub-ShynIT--Allpro-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
@@ -18,7 +16,11 @@
   <img src="https://komarev.com/ghpvc/?username=ShynIT-Allpro&style=for-the-badge&color=6E40C9" alt="Profile views">
 </p>
 
-## 🔹 Introduction
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 Introduction
 
 I'm **Hồng Phong**, also known as **ShynIT-Allpro**.
 
@@ -27,7 +29,11 @@ I'm **Hồng Phong**, also known as **ShynIT-Allpro**.
 - Main ecosystem: **.NET, Windows applications, and automation**
 - Focused on practical software and real-world workflows
 
-## 🔹 A little more about me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 A little more about me
 
 ```csharp
 var profile = new DeveloperProfile
@@ -41,14 +47,22 @@ var profile = new DeveloperProfile
 };
 ```
 
-## 🔹 What I build
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 What I build
 
 - Desktop software and productivity tools
 - Automation workflows for repetitive tasks
 - Integrations, data tools, and business utilities
 - Products that make daily work faster and more organized
 
-## 🔹 Featured product — ZALLPRO
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 Featured product — ZALLPRO
 
 **ZALLPRO** is a desktop toolkit in the Allpro ecosystem for account management, content workflows, and automation across **Zalo and Facebook**.
 
@@ -56,7 +70,7 @@ var profile = new DeveloperProfile
   <a href="https://allpro.vn"><img src="https://img.shields.io/badge/ZALLPRO-Explore%20the%20product-6E40C9?style=for-the-badge&logo=rocket&logoColor=white" alt="ZALLPRO"></a>
 </p>
 
-### 🔹 Main highlights
+### 🐱 Main highlights
 
 - Multi-account management for Zalo and Facebook
 - Find UID, phone number, and profile information
@@ -68,20 +82,23 @@ var profile = new DeveloperProfile
 - Organize accounts with categories and bulk actions
 - Auto Click and utility tools
 
-### 🔹 ZALLPRO in action
+### 🐱 ZALLPRO in action
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f99c7b46-47c6-4677-924a-a79816b05f6d" width="48%" alt="ZALLPRO account management interface">
-  <img src="https://github.com/user-attachments/assets/93a5521e-d724-4a0f-9ba7-f4a8ba688478" width="48%" alt="ZALLPRO automation interface">
+  <img src="https://github.com/user-attachments/assets/93a5521e-d724-4a0f-9ba7-f4a8ba688478" width="100%" alt="ZALLPRO automation interface">
 </p>
 
-### 🔹 Main modules
+### 🐱 Main modules
 
 `Zalo Account` · `Zalo ID Player` · `Zalo Video` · `Auto Facebook`
 
 **Product website:** [allpro.vn](https://allpro.vn)
 
-## 🔹 Technologies and tools
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 Technologies and tools
 
 <p align="center">
   <img src="https://img.shields.io/badge/C%23-Primary%20language-512BD4?style=flat-square&logo=csharp&logoColor=white" alt="C#">
@@ -91,14 +108,22 @@ var profile = new DeveloperProfile
   <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
 </p>
 
-## 🔹 GitHub stats
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ShynIT-Allpro&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" height="160" alt="GitHub stats">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShynIT-Allpro&layout=compact&theme=transparent&hide_border=true" height="160" alt="Top languages">
 </p>
 
-## 🔹 Connect with me
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3&section=header" width="100%" alt="Gradient divider">
+</p>
+
+## 🐱 Connect with me
 
 - GitHub: [@ShynIT-Allpro](https://github.com/ShynIT-Allpro)
 - Product and website: [allpro.vn](https://allpro.vn)
